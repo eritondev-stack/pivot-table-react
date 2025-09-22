@@ -1,0 +1,7 @@
+.draggable {
+  padding: 10px;
+  margin: 5px;
+  background: #f4f4f4;
+  border-radius: 5px;
+  cursor: grab;
+}
